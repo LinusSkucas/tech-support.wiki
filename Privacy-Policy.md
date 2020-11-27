@@ -1,0 +1,1 @@
+The Tech Support app does not collect any of your information whatsoever.
